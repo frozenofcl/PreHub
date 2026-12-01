@@ -85,3 +85,17 @@ Open **[http://localhost:5174/](http://localhost:5174/)** in your browser to vie
 | `npm run install-all` | Recursively installs packages for all sub-projects |
 | `npm run build-all` | Recursively builds production artifacts for all sub-projects |
 | `npm run preview` | Previews the local build of the main dashboard |
+
+<hr>
+
+<p align="center">
+  <a href="https://frozenn.in">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+      <img alt="Frozen" src="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+    </picture>
+  </a>
+</p>
+
+<hr>
